@@ -1,0 +1,13 @@
+pillow
+imagehash
+tqdm
+pyyaml
+librosa
+soundfile
+numpy
+scipy
+pandas
+tensorflow
+scikit-learn
+noisereduce
+sounddevice

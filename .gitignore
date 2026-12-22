@@ -1,0 +1,46 @@
+# --- Data: regenerable from scripts, too large for git ---
+data/raw/
+data/processed/
+
+# --- Trained models: large binary artifacts ---
+*.h5
+*.pt
+*.pth
+*.keras
+
+# --- Keep the small tracking files even though they live under data/ ---
+!data/raw/audio/ambient/esc50_manifest.csv
+!data/raw/audio/ambient/demand_manifest.csv
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- OS/editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+
+demand_downloads/
+esc50_download.zip
+val_predictions.csv
+label_encoder.json
+
+token-kaggle.png
+
+/data/
+/demand_downloads/
+__pycache__/
+.vscode/
+.env
+kaggle.json
+token*
+run_log.txt
+HANDOFF_NOTES.md
+
+atss2.png
+atss3.png
+audio training ss.png
+demo_db.html
